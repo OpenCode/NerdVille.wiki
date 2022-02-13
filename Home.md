@@ -12,7 +12,7 @@ You decide to redeem your life...
 
 **Game elements**
 * [[Keyboard Shortcuts|Keyboard]]
-* [[Charaters|Charaters]]
+* [[Characters|Characters]]
 * [[Environments|Environments]]
 * [[Buildings|Buildings]]
 * [[Resources|Resources]]
