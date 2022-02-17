@@ -14,4 +14,5 @@
 | Decrement Time Speed     | `page down`   |
 | Pause ON/OFF             | `p`           |
 | Switch ASCII/Emoji Style | `Control + g` |
+| Cancel pending event     | `ESC`         |
 | Quit                     | `Control + q` |
